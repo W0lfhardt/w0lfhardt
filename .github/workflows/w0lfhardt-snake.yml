@@ -1,0 +1,36 @@
+name: W0lfhardt contribution snake
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/w0lfhardt-snake.yml"
+permissions:
+  contents: write
+concurrency:
+  group: w0lfhardt-contribution-snake
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate cosmic contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/w0lfhardt-snake-dark.svg?color_snake=#65e4ff&color_dots=#142438,#1b4965,#237da0,#32b6d6,#a1f2ff
+            dist/w0lfhardt-snake-light.svg?color_snake=#6548db&color_dots=#e5edf5,#bad9ea,#78b8d4,#2789ad,#14536f
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish SVGs
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
