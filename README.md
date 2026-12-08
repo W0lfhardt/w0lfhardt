@@ -14,9 +14,9 @@
 
 I'm **Anthony**, also known as **W0lfhardt** — an AI enthusiast and independent creator from Belgium.
 
-I use AI to turn ideas into personal projects, explore technology, make games and solve real problems. My background includes software development studies; today, curiosity and creativity drive what I build.
+I turn curiosity into personal projects: games, experimental systems, automation and open-source contributions. AI is my creative and technical partner; my focus is on ideas, iteration and practical results.
 
-I value experimentation, transparency about AI's role, and testing what I create.
+**Human curiosity. Artificial intelligence. Endless possibilities.**
 
 ## ◈ Project universe
 
@@ -56,8 +56,6 @@ Earlier experiments and software development studies, preserved as part of my jo
 
 <div align="center">
 
-`IDEA → EXPLORE → CREATE → TEST → EVOLVE`
-
-**Stay curious. Build what matters to you.**
+<img src="https://raw.githubusercontent.com/W0lfhardt/w0lfhardt/main/assets/cosmic-footer.svg" width="100%" alt="Stay curious. Keep creating." />
 
 </div>
