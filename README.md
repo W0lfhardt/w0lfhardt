@@ -8,6 +8,12 @@
 
 </div>
 
+<div align="center">
+
+`01 / CURIOSITY` &nbsp; ✦ &nbsp; `02 / CREATION` &nbsp; ✦ &nbsp; `03 / EXPLORATION`
+
+</div>
+
 ## ✦ About me
 
 I'm **Anthony**, also known as **W0lfhardt**. I use artificial intelligence to turn personal ideas into projects, explore unfamiliar technologies and solve problems that matter to me.
@@ -60,6 +66,22 @@ Proposed fix for unit name resolution on WoW Forever.
 </td>
 </tr>
 </table>
+
+## ⌁ The midnight trail
+
+<div align="center">
+
+<sub>Every contribution leaves a trace.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/W0lfhardt/w0lfhardt/output/w0lfhardt-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/W0lfhardt/w0lfhardt/output/w0lfhardt-snake-light.svg" />
+  <img alt="Animated snake exploring W0lfhardt's GitHub contributions" src="https://raw.githubusercontent.com/W0lfhardt/w0lfhardt/output/w0lfhardt-snake-dark.svg" width="100%" />
+</picture>
+
+[![Contribution workflow](https://github.com/W0lfhardt/w0lfhardt/actions/workflows/w0lfhardt-snake.yml/badge.svg)](https://github.com/W0lfhardt/w0lfhardt/actions/workflows/w0lfhardt-snake.yml)
+
+</div>
 
 ## ⌘ From the archives
 
