@@ -1,53 +1,78 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/W0lfhardt/w0lfhardt/main/assets/w0lfhardt-banner.svg" width="100%" alt="W0lfhardt — Human curiosity. Artificial intelligence." />
+<img src="assets/w0lfhardt-banner.svg" width="100%" alt="W0lfhardt — Human curiosity. Artificial intelligence." />
 
 # Anthony Mets · W0lfhardt
 
-**Software development · Experimental AI · Open-source contributions**
+**Software development · Experimental AI · Open source**
 
-Belgium · Independent creator · AI-assisted engineering
+Belgium · Full-stack development · AI-assisted engineering
 
-[![Java](https://img.shields.io/badge/Java-Spring_Boot-082438?style=flat-square&logo=springboot&logoColor=65E4FF)](https://github.com/W0lfhardt/Cellar)
-[![.NET](https://img.shields.io/badge/C%23-.NET-082438?style=flat-square&logo=dotnet&logoColor=65E4FF)](https://github.com/W0lfhardt/Learning)
-[![Angular](https://img.shields.io/badge/Angular-TypeScript-082438?style=flat-square&logo=angular&logoColor=65E4FF)](https://github.com/W0lfhardt/Learning)
+[Java & Spring](https://github.com/W0lfhardt/Cellar) · [C# & .NET](https://github.com/W0lfhardt/Learning/tree/main/MyAPI) · [Angular study archive](https://github.com/W0lfhardt/Learning/tree/main/Angular) · [LinkedIn](https://www.linkedin.com/in/anthonymets/)
 
 </div>
 
-## About me
+I build software with a focus on modular architecture, practical automation and experimental learning systems. I value reproducible tests, clear documentation and transparent AI-assisted development. I'm also an independent craft brewer and a World of Warcraft enthusiast.
 
-I'm Anthony, a Belgian software developer and independent creator with a background in full-stack development and a growing focus on experimental artificial intelligence.
+## Selected projects
 
-I enjoy exploring how software can learn, adapt and improve, while keeping engineering grounded in testing, reproducibility and practical constraints. I work with AI-assisted development tools and value transparent attribution, critical evaluation and continuous learning.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/W0lfhardt/Cellar"><img src="assets/portfolio-cellar.jpg" width="100%" alt="Cellar: atmospheric craft brewery and inventory visualization" /></a>
+<h3><a href="https://github.com/W0lfhardt/Cellar">Cellar</a></h3>
+Modular backend for a brewery: product catalog, physical stock, FEFO reservations, orders and identity.
+<p><strong>Java · Spring Boot · PostgreSQL</strong></p>
+<p>Validated learning backend · <a href="https://github.com/W0lfhardt/Cellar/actions/runs/48117210808">117 tests passed</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/W0lfhardt/Resilience"><img src="assets/portfolio-resilience.jpg" width="100%" alt="Resilience: landscape and climate data visualization" /></a>
+<h3><a href="https://github.com/W0lfhardt/Resilience">Resilience</a></h3>
+Compare climate observations through a deterministic Java API and a browser dashboard. Import CSV data with source labels.
+<p><strong>Java 21 · HTTP · JavaScript</strong></p>
+<p>Runnable MVP · <a href="https://github.com/W0lfhardt/Resilience/pull/1">24 checks and CI</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/W0lfhardt/Developer-lab"><img src="assets/portfolio-lab.jpg" width="100%" alt="Developer Lab: cinematic software research workstation" /></a>
+<h3><a href="https://github.com/W0lfhardt/Developer-lab">Developer Lab</a></h3>
+Small, focused engineering exercises: Bug Zoo debugging and Dungeon Inventory domain modelling.
+<p><strong>C# · .NET · Java · Testing</strong></p>
+<p>Two runnable exercises · <a href="https://github.com/W0lfhardt/Developer-lab/pull/1">42 tests and checks</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/W0lfhardt/Learning/tree/main/MyAPI"><img src="assets/portfolio-learning.jpg" width="100%" alt="Product API: modern developer study and programming workstation" /></a>
+<h3><a href="https://github.com/W0lfhardt/Learning/tree/main/MyAPI">Product API</a></h3>
+Layered product CRUD with a database-free demo, REST endpoints, validation, filtering and HTTP smoke tests.
+<p><strong>ASP.NET Core · C# · SQL Server</strong></p>
+<p>Educational API · <a href="https://github.com/W0lfhardt/Learning">Full-stack learning archive</a></p>
+</td>
+</tr>
+</table>
 
-Outside software, I'm also an independent brewer and a World of Warcraft enthusiast.
+## Open-source contributions
 
-## Current interests
+<table>
+<tr>
+<td width="44%"><a href="https://github.com/W0lfhardt?tab=repositories"><img src="assets/portfolio-gaming.jpg" width="100%" alt="Original fantasy landscape with glowing connected runes" /></a></td>
+<td valign="top">
+<h3>World of Warcraft tooling</h3>
+Proposed compatibility fixes for WoW Forever. These are upstream pull requests, not claims of merged releases.
+<ul>
+<li><a href="https://github.com/Tercioo/Open-Raid-Library/pull/74">LibOpenRaid compatibility</a></li>
+<li><a href="https://github.com/Tercioo/Raid-Check/pull/2">Raid Check unit-name resolution</a></li>
+</ul>
+Credit for upstream projects belongs to their original maintainers.
+</td>
+</tr>
+</table>
 
-- Adaptive software, learning systems and experimental self-improvement.
-- Modular architectures, backend development and automation.
-- Linux, containers, deployment and continuous integration.
-- Game tooling and open-source compatibility work.
+## Research & development
 
-Some of my current research and personal projects are maintained in private repositories. Experimental work should not be mistaken for demonstrated general intelligence or general recursive self-improvement.
+My private projects explore adaptive systems, software learning and experimental self-improvement. I keep research code private and make a distinction between engineering prototypes and demonstrated scientific results.
 
-## Public portfolio
-
-| Project | Focus | Status |
-| --- | --- | --- |
-| [Cellar](https://github.com/W0lfhardt/Cellar) | Inventory and order management backend, Spring Boot and Spring Modulith | Archived learning project |
-| [Learning](https://github.com/W0lfhardt/Learning) | Java, C#, .NET, SQL, Angular and full-stack exercises | Archived learning portfolio |
-| [Developer Lab](https://github.com/W0lfhardt/Developer-lab) | Software development experiments | Archived |
-| [Resilience](https://github.com/W0lfhardt/Resilience) | Earlier experimental work | Archived |
-
-## Open-source and gaming
-
-<div align="center">
-<a href="https://github.com/Tercioo/Open-Raid-Library/pull/74"><img width="48%" src="https://raw.githubusercontent.com/W0lfhardt/w0lfhardt/main/assets/card-raidlib.svg" alt="LibOpenRaid — WoW Forever compatibility" /></a>
-<a href="https://github.com/Tercioo/Raid-Check/pull/2"><img width="48%" src="https://raw.githubusercontent.com/W0lfhardt/w0lfhardt/main/assets/card-raidcheck.svg" alt="Raid Check — WoW Forever compatibility" /></a>
-</div>
-
-Proposed compatibility fixes for World of Warcraft Forever. My public repositories also include an [ElvUI](https://github.com/W0lfhardt/ElvUI) copy; credit for upstream projects belongs to their original maintainers.
+The public portfolio contains learning projects and bounded MVPs; AI-assisted work is attributed in each relevant repository.
 
 ## Contribution activity
 
@@ -59,8 +84,6 @@ Proposed compatibility fixes for World of Warcraft Forever. My public repositori
   <img alt="Animated contribution activity" src="https://raw.githubusercontent.com/W0lfhardt/w0lfhardt/output/w0lfhardt-snake-dark.svg" width="100%" />
 </picture>
 
-[![Contribution workflow](https://github.com/W0lfhardt/w0lfhardt/actions/workflows/w0lfhardt-snake.yml/badge.svg)](https://github.com/W0lfhardt/w0lfhardt/actions/workflows/w0lfhardt-snake.yml)
-
-<img src="https://raw.githubusercontent.com/W0lfhardt/w0lfhardt/main/assets/cosmic-footer.svg" width="100%" alt="Stay curious. Keep creating." />
+<img src="assets/cosmic-footer.svg" width="100%" alt="Stay curious. Keep creating." />
 
 </div>
