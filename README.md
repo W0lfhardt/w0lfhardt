@@ -23,7 +23,7 @@ I build software with a focus on modular architecture, practical automation and 
 <h3><a href="https://github.com/W0lfhardt/Cellar">Cellar</a></h3>
 Modular backend for a brewery: product catalog, physical stock, FEFO reservations, orders and identity.
 <p><strong>Java · Spring Boot · PostgreSQL</strong></p>
-<p>Validated learning backend · <a href="https://github.com/W0lfhardt/Cellar/actions/runs/48117210808">117 tests passed</a></p>
+<p>Docker demo · <a href="https://github.com/W0lfhardt/Cellar/pull/2">117 tests + container CI</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/W0lfhardt/Resilience"><img src="assets/portfolio-resilience.jpg" width="100%" alt="Resilience: landscape and climate data visualization" /></a>
@@ -46,7 +46,7 @@ Small, focused engineering exercises: Bug Zoo debugging and Dungeon Inventory do
 <h3><a href="https://github.com/W0lfhardt/Learning/tree/main/MyAPI">Product API</a></h3>
 Layered product CRUD with a database-free demo, REST endpoints, validation, filtering and HTTP smoke tests.
 <p><strong>ASP.NET Core · C# · SQL Server</strong></p>
-<p>Educational API · <a href="https://github.com/W0lfhardt/Learning">Full-stack learning archive</a></p>
+<p>Runnable demo · <a href="https://github.com/W0lfhardt/Learning/pull/1">Build and HTTP test</a> · <a href="https://github.com/W0lfhardt/Learning">Study archive</a></p>
 </td>
 </tr>
 </table>
