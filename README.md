@@ -8,7 +8,7 @@
 
 Belgium · Full-stack development · AI-assisted engineering
 
-[Java & Spring](https://github.com/W0lfhardt/Cellar) · [C# & .NET](https://github.com/W0lfhardt/Learning/tree/main/MyAPI) · [Angular study archive](https://github.com/W0lfhardt/Learning/tree/main/Angular) · [LinkedIn](https://www.linkedin.com/in/anthonymets/)
+[Java & Spring](https://github.com/W0lfhardt/Cellar) · [C# & .NET](https://github.com/W0lfhardt/Learning/tree/main/MyAPI) · [Angular](https://github.com/W0lfhardt/Resilience) · [LinkedIn](https://www.linkedin.com/in/anthonymets/)
 
 </div>
 
@@ -21,16 +21,16 @@ I build software with a focus on modular architecture, practical automation and 
 <td width="50%" valign="top">
 <a href="https://github.com/W0lfhardt/Cellar"><img src="assets/portfolio-cellar.jpg" width="100%" alt="Cellar: atmospheric craft brewery and inventory visualization" /></a>
 <h3><a href="https://github.com/W0lfhardt/Cellar">Cellar</a></h3>
-Modular backend for a brewery: product catalog, physical stock, FEFO reservations, orders and identity.
-<p><strong>Java · Spring Boot · PostgreSQL</strong></p>
-<p>Docker demo · <a href="https://github.com/W0lfhardt/Cellar/pull/2">117 tests + container CI</a></p>
+Full-stack brewery workspace: product catalog, physical stock, FEFO reservations and order fulfilment.
+<p><strong>Angular · Spring Boot · Spring Modulith · PostgreSQL</strong></p>
+<p><a href="https://w0lfhardt.github.io/Cellar/"><strong>Try live demo</strong></a> · <a href="https://github.com/W0lfhardt/Cellar/actions">Automated tests</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/W0lfhardt/Resilience"><img src="assets/portfolio-resilience.jpg" width="100%" alt="Resilience: landscape and climate data visualization" /></a>
 <h3><a href="https://github.com/W0lfhardt/Resilience">Resilience</a></h3>
-Compare climate observations through a deterministic Java API and a browser dashboard. Import CSV data with source labels.
-<p><strong>Java 21 · HTTP · JavaScript</strong></p>
-<p>Runnable MVP · <a href="https://github.com/W0lfhardt/Resilience/pull/1">24 checks and CI</a></p>
+Climate observation dashboard: import CSV data, compare temperatures and precipitation, and export an analysis with source labels.
+<p><strong>Angular · Java 21 · Spring Boot</strong></p>
+<p><a href="https://w0lfhardt.github.io/Resilience/"><strong>Try live demo</strong></a> · <a href="https://github.com/W0lfhardt/Resilience/actions">Automated tests</a></p>
 </td>
 </tr>
 <tr>

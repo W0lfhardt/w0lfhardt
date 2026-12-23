@@ -1,0 +1,38 @@
+name: Portfolio checks
+on:
+  pull_request:
+    paths:
+      - README.md
+      - assets/**
+      - .github/workflows/portfolio-check.yml
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - assets/**
+      - .github/workflows/portfolio-check.yml
+permissions:
+  contents: read
+jobs:
+  portfolio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check image assets and published demo links
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          from urllib.request import urlopen
+          readme = Path('README.md').read_text()
+          for image in re.findall(r'src="(assets/[^"]+)"', readme):
+              assert Path(image).is_file() and Path(image).stat().st_size > 0, image
+          demos = set(re.findall(r'https://w0lfhardt\.github\.io/[A-Za-z]+/', readme))
+          assert len(demos) == 2, demos
+          for demo in sorted(demos):
+              with urlopen(demo, timeout=20) as response:
+                  assert response.status == 200 and '<app-root>' in response.read().decode(), demo
+              print('Verified', demo)
+          PY
