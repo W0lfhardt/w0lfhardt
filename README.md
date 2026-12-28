@@ -18,7 +18,7 @@ I build software with a focus on modular architecture, practical automation and 
 
 <table>
 <tr>
-<td width="44%"><a href="https://github.com/W0lfhardt/miralabs"><img src="assets/portfolio-mira.jpg" width="100%" alt="Mira: a self-built learning assistant, measured rather than prompted" /></a></td>
+<td width="44%" valign="top"><a href="https://github.com/W0lfhardt/miralabs"><img src="assets/portfolio-mira.jpg" width="100%" alt="Mira: a self-built learning assistant, measured rather than prompted" /></a></td>
 <td valign="top">
 <h3><a href="https://github.com/W0lfhardt/miralabs">Mira</a> — a learning assistant built from scratch</h3>
 Mira is a personal assistant written in Python that <strong>learns</strong> skills — arithmetic, programming, chess and text transformations, most recently from verified web sources — instead of delegating them to a general-purpose language model. Methods are induced from examples, validated on cases never seen during training, and adopted only when the gain is statistically measured.
@@ -47,7 +47,7 @@ Full-stack brewery workspace: product catalog, physical stock, FEFO reservations
 <td width="50%" valign="top">
 <a href="https://github.com/W0lfhardt/Resilience"><img src="assets/portfolio-resilience.jpg" width="100%" alt="Resilience: landscape and climate data visualization" /></a>
 <h3><a href="https://github.com/W0lfhardt/Resilience">Resilience</a></h3>
-Climate observation dashboard: import CSV data, compare temperatures and precipitation, and export an analysis with source labels.
+Climate observation dashboard: CSV import, temperature and precipitation comparison, source-labelled exports.
 <p><strong>Angular · Java 21 · Spring Boot</strong></p>
 <p><a href="https://w0lfhardt.github.io/Resilience/"><strong>Try live demo</strong></a> · <a href="https://github.com/W0lfhardt/Resilience/actions">Automated tests</a></p>
 </td>
@@ -58,29 +58,40 @@ Climate observation dashboard: import CSV data, compare temperatures and precipi
 <h3><a href="https://github.com/W0lfhardt/Developer-lab">Developer Lab</a></h3>
 Small, focused engineering exercises: Bug Zoo debugging and Dungeon Inventory domain modelling.
 <p><strong>C# · .NET · Java · Testing</strong></p>
-<p>Two runnable exercises · <a href="https://github.com/W0lfhardt/Developer-lab/pull/1">42 tests and checks</a></p>
+<p><strong>Two runnable exercises</strong> · <a href="https://github.com/W0lfhardt/Developer-lab/pull/1">42 tests and checks</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/W0lfhardt/Learning/tree/main/MyAPI"><img src="assets/portfolio-learning.jpg" width="100%" alt="Product API: modern developer study and programming workstation" /></a>
 <h3><a href="https://github.com/W0lfhardt/Learning/tree/main/MyAPI">Product API</a></h3>
 Layered product CRUD with a database-free demo, REST endpoints, validation, filtering and HTTP smoke tests.
 <p><strong>ASP.NET Core · C# · SQL Server</strong></p>
-<p>Runnable demo · <a href="https://github.com/W0lfhardt/Learning/pull/1">Build and HTTP test</a> · <a href="https://github.com/W0lfhardt/Learning">Study archive</a></p>
+<p><strong>Runnable demo</strong> · <a href="https://github.com/W0lfhardt/Learning/pull/1">Build and HTTP test</a> · <a href="https://github.com/W0lfhardt/Learning">Study archive</a></p>
 </td>
 </tr>
 </table>
 
 ## Skills
 
-- **Languages & frameworks** — Python, Java / Spring Boot & Spring Modulith, C# / ASP.NET Core, TypeScript / Angular, SQL (PostgreSQL, SQL Server)
-- **Engineering practice** — modular architecture, automated testing, CI with pinned actions and minimal permissions, reproducible environments (Docker)
-- **Experimental AI** — program synthesis, measured skill acquisition, calibrated abstention, sandboxed code execution, least-privilege agent infrastructure
+<table>
+<tr>
+<td valign="top"><strong>Languages &amp; frameworks</strong></td>
+<td valign="top">Python, Java / Spring Boot &amp; Spring Modulith, C# / ASP.NET Core, TypeScript / Angular, SQL (PostgreSQL, SQL Server)</td>
+</tr>
+<tr>
+<td valign="top"><strong>Engineering practice</strong></td>
+<td valign="top">Modular architecture, automated testing, CI with pinned actions and minimal permissions, reproducible environments (Docker)</td>
+</tr>
+<tr>
+<td valign="top"><strong>Experimental AI</strong></td>
+<td valign="top">Program synthesis, measured skill acquisition, calibrated abstention, sandboxed code execution, least-privilege agent infrastructure</td>
+</tr>
+</table>
 
 ## Open-source contributions
 
 <table>
 <tr>
-<td width="44%"><a href="https://github.com/W0lfhardt?tab=repositories"><img src="assets/portfolio-gaming.jpg" width="100%" alt="Original fantasy landscape with glowing connected runes" /></a></td>
+<td width="44%" valign="top"><a href="https://github.com/Total-RP/Total-RP-3/pull/1515"><img src="assets/portfolio-gaming.jpg" width="100%" alt="Original fantasy landscape with glowing connected runes" /></a></td>
 <td valign="top">
 <h3>World of Warcraft tooling</h3>
 Proposed compatibility fixes for WoW Forever. These are upstream pull requests, not claims of merged releases.
