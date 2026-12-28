@@ -21,7 +21,7 @@ I build software with a focus on modular architecture, practical automation and 
 <td width="44%"><a href="https://github.com/W0lfhardt/miralabs"><img src="assets/portfolio-mira.jpg" width="100%" alt="Mira: a self-built learning assistant, measured rather than prompted" /></a></td>
 <td valign="top">
 <h3><a href="https://github.com/W0lfhardt/miralabs">Mira</a> — a learning assistant built from scratch</h3>
-Mira is a personal assistant written in Python that <strong>learns</strong> skills — arithmetic, programming and chess — instead of delegating them to a general-purpose language model. Methods are induced from examples, validated on cases never seen during training, and adopted only when the gain is statistically measured.
+Mira is a personal assistant written in Python that <strong>learns</strong> skills — arithmetic, programming, chess and text transformations, most recently from verified web sources — instead of delegating them to a general-purpose language model. Methods are induced from examples, validated on cases never seen during training, and adopted only when the gain is statistically measured.
 <ul>
 <li><strong>Measured learning</strong> — sealed, hash-locked examinations; adoption only on a significant measured gain (95% CI); calibrated abstention when confidence is insufficient.</li>
 <li><strong>Sandboxed execution</strong> — untrusted generated code runs in a network-less, resource-limited container.</li>
@@ -85,6 +85,7 @@ Layered product CRUD with a database-free demo, REST endpoints, validation, filt
 <h3>World of Warcraft tooling</h3>
 Proposed compatibility fixes for WoW Forever. These are upstream pull requests, not claims of merged releases.
 <ul>
+<li><a href="https://github.com/Total-RP/Total-RP-3/pull/1515">Total RP 3 — character tooltip fix</a>: root-caused a lingering tooltip on unit frames in the addon's own code, wrote the patch, verified it in game, and submitted it upstream.</li>
 <li><a href="https://github.com/Tercioo/Open-Raid-Library/pull/74">LibOpenRaid compatibility</a></li>
 <li><a href="https://github.com/Tercioo/Raid-Check/pull/2">Raid Check unit-name resolution</a></li>
 </ul>
