@@ -8,11 +8,30 @@
 
 Belgium · Full-stack development · AI-assisted engineering
 
-[Java & Spring](https://github.com/W0lfhardt/Cellar) · [C# & .NET](https://github.com/W0lfhardt/Learning/tree/main/MyAPI) · [Angular](https://github.com/W0lfhardt/Resilience) · [LinkedIn](https://www.linkedin.com/in/anthonymets/)
+[Java & Spring](https://github.com/W0lfhardt/Cellar) · [C# & .NET](https://github.com/W0lfhardt/Learning/tree/main/MyAPI) · [Angular](https://github.com/W0lfhardt/Resilience) · [Python](https://github.com/W0lfhardt/miralabs) · [LinkedIn](https://www.linkedin.com/in/anthonymets/)
 
 </div>
 
 I build software with a focus on modular architecture, practical automation and experimental learning systems. I value reproducible tests, clear documentation and transparent AI-assisted development. I'm also an independent craft brewer and a World of Warcraft enthusiast.
+
+## Flagship project — Mira
+
+<table>
+<tr>
+<td width="44%"><a href="https://github.com/W0lfhardt/miralabs"><img src="assets/portfolio-mira.jpg" width="100%" alt="Mira: a self-built learning assistant, measured rather than prompted" /></a></td>
+<td valign="top">
+<h3><a href="https://github.com/W0lfhardt/miralabs">Mira</a> — a learning assistant built from scratch</h3>
+Mira is a personal assistant written in Python that <strong>learns</strong> skills — arithmetic, programming and chess — instead of delegating them to a general-purpose language model. Methods are induced from examples, validated on cases never seen during training, and adopted only when the gain is statistically measured.
+<ul>
+<li><strong>Measured learning</strong> — sealed, hash-locked examinations; adoption only on a significant measured gain (95% CI); calibrated abstention when confidence is insufficient.</li>
+<li><strong>Sandboxed execution</strong> — untrusted generated code runs in a network-less, resource-limited container.</li>
+<li><strong>Partitioned services</strong> — least-privilege service isolation and a code-gated guardian for remote-agent actions on the host.</li>
+</ul>
+<p><strong>Python · Program synthesis · Statistical validation · Docker</strong></p>
+<p><a href="https://github.com/W0lfhardt/miralabs"><strong>Explore the public showcase</strong></a> — architecture and selected modules. Mira runs as a private system; the showcase is a filtered public snapshot of the private repository.</p>
+</td>
+</tr>
+</table>
 
 ## Selected projects
 
@@ -51,6 +70,12 @@ Layered product CRUD with a database-free demo, REST endpoints, validation, filt
 </tr>
 </table>
 
+## Skills
+
+- **Languages & frameworks** — Python, Java / Spring Boot & Spring Modulith, C# / ASP.NET Core, TypeScript / Angular, SQL (PostgreSQL, SQL Server)
+- **Engineering practice** — modular architecture, automated testing, CI with pinned actions and minimal permissions, reproducible environments (Docker)
+- **Experimental AI** — program synthesis, measured skill acquisition, calibrated abstention, sandboxed code execution, least-privilege agent infrastructure
+
 ## Open-source contributions
 
 <table>
@@ -70,9 +95,9 @@ Credit for upstream projects belongs to their original maintainers.
 
 ## Research & development
 
-My private projects explore adaptive systems, software learning and experimental self-improvement. I keep research code private and make a distinction between engineering prototypes and demonstrated scientific results.
+My flagship research project is **Mira** (above): an assistant that acquires verifiable skills through measured learning rather than prompting. Its production system stays private — it holds personal data and runs on private infrastructure — while a filtered public showcase presents its architecture and representative modules.
 
-The public portfolio contains learning projects and bounded MVPs; AI-assisted work is attributed in each relevant repository.
+I keep a clear distinction between engineering prototypes and demonstrated results: a capability is only claimed once it has been measured on data the system never trained on. AI-assisted work is attributed in each relevant repository.
 
 ## Contribution activity
 
